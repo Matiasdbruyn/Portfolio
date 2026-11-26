@@ -3,6 +3,7 @@ import useReveal from '../hooks/useReveal.js'
 import Lightbox from './Lightbox.jsx'
 import certBackend from '../assets/certificados/full-stack-backend.jpg'
 import certBackend2 from '../assets/certificados/full-stack-backend-2.jpg'
+import certBackend3 from '../assets/certificados/full-stack-backend-3.jpg'
 import certCongresoSuplementacion from '../assets/certificados/congreso-suplementacion.jpg'
 import certReact from '../assets/certificados/full-stack-react.jpg'
 import certNutricionDeportiva from '../assets/certificados/nutricion-deportiva.jpg'
@@ -37,9 +38,8 @@ const EDUCATION = [
   {
     title: 'Desarrollo Web Full Stack',
     org: 'Coderhouse',
-    dates: '2025 — actualidad',
-    state: 'En curso',
-    progress: true,
+    dates: '2025 — 2026',
+    state: 'Completado',
     category: 'dev',
     certs: [
       { src: certFullStackDesarrolloWeb, alt: 'Certificado de Desarrollo Web — Desarrollo Web Full Stack' },
@@ -47,6 +47,7 @@ const EDUCATION = [
       { src: certReact, alt: 'Certificado de React JS — Desarrollo Web Full Stack' },
       { src: certBackend, alt: 'Certificado de Programación Backend I — Desarrollo Web Full Stack' },
       { src: certBackend2, alt: 'Certificado de Programación Backend II — Desarrollo Web Full Stack' },
+      { src: certBackend3, alt: 'Certificado de Programación Backend III: Testing y Escalabilidad — Desarrollo Web Full Stack' },
     ],
   },
   {

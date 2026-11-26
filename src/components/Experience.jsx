@@ -21,7 +21,7 @@ const JOBS = [
   },
   {
     role: 'Prácticas Comunitarias',
-    org: 'Centro de Personas Mayores',
+    org: 'Centro de Personas Mayores “Nuevos Horizontes”',
     dates: '2024',
     category: 'nutricion',
     bullets: [
@@ -43,7 +43,7 @@ const JOBS = [
     role: 'Maquetador CMS',
     org: 'Evirtual',
     dates: '2023',
-    category: 'dev',
+    category: 'ambos',
     current: true,
     bullets: [
       'Gestión y resolución de tickets a través de Jira, respetando tiempos estimados.',
